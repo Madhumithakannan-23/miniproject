@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Forecast App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Weather Forecast</h1>
+            <p>Get current weather and 5-day forecast for any city</p>
+        </header>
+        
+        <div class="search-container">
+            <input type="text" id="city-input" placeholder="Enter city name...">
+            <button id="search-btn">Search</button>
+        </div>
+        
+        <div class="loading">
+            <div class="spinner"></div>
+            <p>Fetching weather data...</p>
+        </div>
+        
+        <div class="error-message" id="error-message"></div>
+        
+        <div class="weather-card" id="current-weather">
+            <div class="current-weather">
+                <div>
+                    <h2 id="city-name">City Name</h2>
+                    <p id="weather-condition">Condition</p>
+                </div>
+                <img class="weather-icon" id="weather-icon" src="" alt="Weather Icon">
+                <div class="temperature" id="temperature">0°C</div>
+            </div>
+            
+            <div class="weather-details">
+                <div class="detail-item">
+                    <p>Feels Like</p>
+                    <p id="feels-like">0°C</p>
+                </div>
+                <div class="detail-item">
+                    <p>Humidity</p>
+                    <p id="humidity">0%</p>
+                </div>
+                <div class="detail-item">
+                    <p>Wind Speed</p>
+                    <p id="wind-speed">0 m/s</p>
+                </div>
+                <div class="detail-item">
+                    <p>Pressure</p>
+                    <p id="pressure">0 hPa</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="forecast-container" id="forecast-container">
+            <h3 class="forecast-title">5-Day Forecast</h3>
+            <div class="forecast-cards" id="forecast-cards">
+            </div>
+        </div>
+    </div>
+
+    <script src="script1.js"></script>
+</body>
+</html>
